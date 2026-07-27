@@ -1,7 +1,7 @@
 <h1 align="center"> Rocketseat </h1>
 
 <p align="center">
-Construção de front ensinado em curso promovido pela Rocketseat para ensino de tecnologias WEB.
+Construção de front ensinado em curso promovido pela Rocketseat para aprendizado de tecnologias WEB.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Esse projeto foi desenvolvido com as seguintes tecnologias:
 
 ## 💻 Projeto
 
-Projeto de uma bio com links construído par aprendizado de Front end.
+Projeto de uma bio com links construído para aprendizado de Front end.
 
 ## 🔖 Layout
 
